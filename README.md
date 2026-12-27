@@ -2,7 +2,7 @@
 
 A bank for the terminal, in C++17. It has customers, an admin, deposits, withdrawals and transfers, and it saves everything in one file.
 
-[![CI](https://github.com/Athaher-Sayem/Bank-Managemnt-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/Athaher-Sayem/Bank-Managemnt-Project/actions/workflows/ci.yml)
+[![CI](https://github.com/Athaher-Sayem/Bank-Management-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/Athaher-Sayem/Bank-Management-Project/actions/workflows/ci.yml)
 
 ## Run it
 
