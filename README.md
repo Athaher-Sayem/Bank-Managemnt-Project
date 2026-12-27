@@ -33,3 +33,7 @@ I wrote the first version for a course in my 2nd semester. It is still in [`lega
 `bank.cpp` holds the rules and never reads the keyboard, so the tests can use it directly.
 
 I wrote SHA-256 and PBKDF2 myself to understand them, and the tests compare them with published values. A real product should use a known library. This is a learning project: do not keep real money or real people's data in it.
+
+## Licence
+
+[MIT](LICENSE).
