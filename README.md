@@ -4,6 +4,21 @@ A bank for the terminal, in C++17. It has customers, an admin, deposits, withdra
 
 [![CI](https://github.com/Athaher-Sayem/Bank-Management-Project/actions/workflows/ci.yml/badge.svg)](https://github.com/Athaher-Sayem/Bank-Management-Project/actions/workflows/ci.yml)
 
+## How it fits together
+
+```mermaid
+flowchart TD
+    U[Keyboard] --> M[main.cpp: menus]
+    M --> L{Login correct?}
+    L -->|three wrong tries| K[Account locked]
+    L -->|yes| B[bank.cpp: rules and amounts]
+    C[crypto.cpp: password hashes] --> L
+    B --> N[New file, complete]
+    N -->|replaces| D[(bank.dat)]
+    T[Tests] --> B
+    T --> C
+```
+
 ## Run it
 
 Needs CMake and a C++17 compiler. There is nothing else to install.
