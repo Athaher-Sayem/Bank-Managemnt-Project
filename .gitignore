@@ -1,0 +1,5 @@
+build/
+*.dat
+*.dat.tmp
+*.exe
+.vscode/

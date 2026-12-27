@@ -1,0 +1,27 @@
+cmake_minimum_required(VERSION 3.16)
+project(bank CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+if(NOT CMAKE_BUILD_TYPE AND NOT CMAKE_CONFIGURATION_TYPES)
+  set(CMAKE_BUILD_TYPE Release)
+endif()
+if(MSVC)
+  add_compile_options(/W4)
+  add_compile_definitions(NOMINMAX)
+else()
+  add_compile_options(-Wall -Wextra -Wpedantic)
+endif()
+
+add_library(bank_core src/bank.cpp src/crypto.cpp)
+if(WIN32)
+  target_link_libraries(bank_core advapi32)
+endif()
+
+add_executable(bank src/main.cpp)
+target_link_libraries(bank bank_core)
+
+enable_testing()
+add_executable(bank_tests tests/test_bank.cpp)
+target_link_libraries(bank_tests bank_core)
+add_test(NAME bank_tests COMMAND bank_tests)
